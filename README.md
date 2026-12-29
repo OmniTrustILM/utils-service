@@ -1,5 +1,12 @@
 # CZERTAINLY-Utils-Service
 
+> [!IMPORTANT]
+> This service is retired and this repository is archived. ILM 2.22.0 and later do not need it:
+> - [Core](https://github.com/OmniTrustILM/core) reads uploaded certificates and certificate requests with `POST /v1/inspections`.
+> - Core returns the ASN.1 structure of a certificate with `GET /v1/certificates/{uuid}/asn1`.
+>
+> ILM up to 2.21 still uses version 1.0.2. Its image `hub.omnitrustregistry.com/ilm/utils-service:1.0.2` and its Helm chart stay available.
+
 > This repository is part of the commercial open-source project CZERTAINLY. You can find more information about the project at [CZERTAINLY](https://github.com/3KeyCompany/CZERTAINLY) repository, including the contribution guide.
 
 This Utils Service contains support function for platform components, for example:
